@@ -1,5 +1,3 @@
-# Tools
-
 The model sees JSON schemas from `app/tools/registry.py` and receives tool results as text. Tool names are the public contract between the agent and the model.
 
 ## Current tools
